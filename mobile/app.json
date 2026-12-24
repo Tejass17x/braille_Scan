@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "Braille Lipi Scanner",
+    "slug": "braille-lipi-scanner",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#0B132B"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Braille Lipi Scanner uses the camera offline to scan Braille dots.",
+        "NSPhotoLibraryUsageDescription": "Braille Lipi Scanner accesses your photos offline to scan Braille images."
+      }
+    },
+    "android": {
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.READ_MEDIA_IMAGES"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow Braille Lipi Scanner to access your camera for offline Braille scanning."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow Braille Lipi Scanner to pick Braille images from your gallery offline."
+        }
+      ]
+    ]
+  }
+}
